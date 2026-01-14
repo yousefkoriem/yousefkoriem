@@ -39,7 +39,7 @@ I build AI prototypes, mentor teams for programming contests, and teach students
 ---
 
 ## 🧰 Tech & Tools
-Badges below show primary libraries & frameworks I work with.
+### Badges below show primary libraries & frameworks I work with.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -48,7 +48,8 @@ Badges below show primary libraries & frameworks I work with.
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Library & ML badges:
+### Library & ML badges:
+
 ![LangChain](https://img.shields.io/badge/LangChain-8A2BE2?style=for-the-badge&logo=langchain&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-2ECC71?style=for-the-badge&logo=pinecone&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
