@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Explaining difficult ideas simply and building tools that make them useful — Yousef Koriem">
+  <defs>
+    <linearGradient id="footer-bg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="wave-dark-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="accent-bottom-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="footer-clip-dark">
+      <rect x="1" y="1" width="1198" height="102" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .quote {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 16.5px;
+      fill: #e2e8f0;
+    }
+    .attrib {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 12px;
+      fill: #94a3b8;
+      letter-spacing: 0.6px;
+    }
+  </style>
+
+  <g clip-path="url(#footer-clip-dark)">
+    <rect x="0" y="0" width="1200" height="104" fill="url(#footer-bg-dark)"/>
+    <path d="M0,74 C220,44 420,96 660,64 C880,34 1040,80 1200,58 L1200,104 L0,104 Z" fill="url(#wave-dark-1)"/>
+    <rect x="0" y="101" width="1200" height="3" fill="url(#accent-bottom-dark)"/>
+    <text x="600" y="45" text-anchor="middle" class="quote">“Explaining difficult ideas simply and building tools that make them useful.”</text>
+    <text x="600" y="72" text-anchor="middle" class="attrib">— YOUSEF KORIEM · OPEN TO RESEARCH &amp; ENGINEERING COLLABORATION</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="102" rx="14" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.2"/>
+</svg>
