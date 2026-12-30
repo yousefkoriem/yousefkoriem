@@ -1,5 +1,9 @@
 <div align="center">
-  <img alt="Yousef Koriem — AI & Machine Learning Engineer" src="./assets/header-dark.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Yousef Koriem — AI &amp; Machine Learning Engineer" src="./assets/header-dark.svg" width="100%" />
+  </picture>
 
   <br /><br />
 
@@ -174,5 +178,9 @@ I am a Computer Science undergraduate (**GPA 3.68 / 4.0**) focused on **applied 
 ---
 
 <div align="center">
-  <img alt="Explaining difficult ideas simply and building tools that make them useful — Yousef Koriem" src="./assets/footer-dark.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Explaining difficult ideas simply and building tools that make them useful — Yousef Koriem" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
 </div>
