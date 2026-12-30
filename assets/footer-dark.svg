@@ -38,10 +38,10 @@
 
   <g clip-path="url(#footer-clip-dark)">
     <rect x="0" y="0" width="1200" height="104" fill="url(#footer-bg-dark)"/>
-    <path d="M0,74 C220,44 420,96 660,64 C880,34 1040,80 1200,58 L1200,104 L0,104 Z" fill="url(#wave-dark-1)"/>
+    <path d="M0,84 C220,66 420,98 660,78 C880,62 1040,92 1200,76 L1200,104 L0,104 Z" fill="url(#wave-dark-1)"/>
     <rect x="0" y="101" width="1200" height="3" fill="url(#accent-bottom-dark)"/>
     <text x="600" y="45" text-anchor="middle" class="quote">“Explaining difficult ideas simply and building tools that make them useful.”</text>
-    <text x="600" y="72" text-anchor="middle" class="attrib">— YOUSEF KORIEM · OPEN TO RESEARCH &amp; ENGINEERING COLLABORATION</text>
+    <text x="600" y="73" text-anchor="middle" class="attrib">— YOUSEF KORIEM · YOUSEFKORIEM.IS-A.DEV · OPEN TO RESEARCH &amp; ENGINEERING COLLABORATION</text>
   </g>
 
   <rect x="1" y="1" width="1198" height="102" rx="14" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.2"/>
