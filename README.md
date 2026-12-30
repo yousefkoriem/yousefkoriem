@@ -3,8 +3,8 @@
 
   <br /><br />
 
-  <a href="https://yousefkoriem.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-yousefkoriem.github.io-1e293b?style=for-the-badge&labelColor=0f172a&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" />
+  <a href="https://yousefkoriem.is-a.dev">
+    <img src="https://img.shields.io/badge/Portfolio-yousefkoriem.is--a.dev-1e293b?style=for-the-badge&labelColor=0f172a&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/yousefkoriem/">
     <img src="https://img.shields.io/badge/LinkedIn-in%2Fyousefkoriem-1e293b?style=for-the-badge&labelColor=0f172a&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
@@ -71,7 +71,7 @@ I am a Computer Science undergraduate (**GPA 3.68 / 4.0**) focused on **applied 
     <td width="50%" valign="top">
       <h3><a href="https://github.com/yousefkoriem/AI4I-Predictive-Maintenance">AI4I 2020 Predictive Maintenance</a></h3>
       <p>
-        <a href="https://yousefkoriem.github.io/AI4I-Predictive-Maintenance/"><img src="https://img.shields.io/badge/Project_Site-GitHub_Pages-1e293b?style=flat-square&labelColor=0f172a&logo=githubpages&logoColor=38bdf8" alt="Project Site" /></a>
+        <a href="https://yousefkoriem.is-a.dev/AI4I-Predictive-Maintenance/"><img src="https://img.shields.io/badge/Project_Site-GitHub_Pages-1e293b?style=flat-square&labelColor=0f172a&logo=githubpages&logoColor=38bdf8" alt="Project Site" /></a>
         <a href="https://github.com/yousefkoriem/AI4I-Predictive-Maintenance"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&labelColor=0f172a&logo=github&logoColor=e2e8f0" alt="Source" /></a>
       </p>
       <p>End-to-end <strong>PyTorch</strong> industrial failure prediction (<strong>0.9801 ROC-AUC</strong>, <strong>0.7978 PR-AUC</strong>) using physics-informed features, fine-tuned transfer learning for 5-mode diagnosis (<code>TWF</code>, <code>HDF</code>, <code>PWF</code>, <code>OSF</code>, <code>RNF</code>), and a Streamlit + SQLite live What-if dashboard.</p>
