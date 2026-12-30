@@ -34,11 +34,11 @@
 
 ## About
 
-I am a Computer Science undergraduate (**GPA 3.68 / 4.0**) focused on **applied Machine Learning, Computer Vision, and RAG / Agentic AI systems**. Beyond shipping end-to-end research prototypes and interactive inference platforms, I lead the AI Committee at **IEEE Beni Suef Student Branch** and mentor university students in algorithms and competitive programming as a **2× ECPC Finalist**.
+I am a Computer Science undergraduate (**GPA 3.68 / 4.0**) focused on **applied Machine Learning, Computer Vision, and RAG / Agentic AI systems**. Beyond shipping end-to-end research prototypes and interactive inference platforms, I am the **Founder & Chairman of the IEEE CS/CIS BSU Chapter** (having also led the AI Committee at **IEEE Beni Suef Student Branch**) and mentor university students in algorithms and competitive programming as a **2× ECPC Finalist**.
 
 | Focus Areas | Leadership & Community | Academic Profile |
 | :--- | :--- | :--- |
-| Computer Vision & Object Detection | **Head of AI Committee** — IEEE BSU | **B.Sc. Computer Science** (2023 – Present) |
+| Computer Vision & Object Detection | **Founder & Chairman** — IEEE CS/CIS BSU Chapter | **B.Sc. Computer Science** (2023 – Present) |
 | RAG Systems, LLM Agents & REST APIs | **Technical Mentor & Problem Setter** — ICPC BSU | Faculty of Computers & AI, Beni Suef University |
 | Predictive Maintenance & Tabular ML | **Scientific Committee Secretary** — Student Union | **DEPI** — Microsoft ML Engineer Track |
 
@@ -141,6 +141,7 @@ I am a Computer Science undergraduate (**GPA 3.68 / 4.0**) focused on **applied 
 
 | Role | Organization | Period | Key Contributions |
 | :--- | :--- | :--- | :--- |
+| **Founder & Chairman** | IEEE CS/CIS BSU Chapter | Present | Founded and chair the IEEE Computer Society & Computational Intelligence Society (CS/CIS) student chapter at Beni Suef University, driving technical programs, research initiatives, and AI/CS community growth. |
 | **Head, AI Committee** | IEEE Beni Suef Student Branch | Nov 2025 – Present | Lead AI training programs, technical workshops, and project supervision; led engineering of the branch RAG AI chatbot. |
 | **Machine Learning Engineer *(Track)*** | Digital Egyptian Pioneers Initiative (DEPI) — Microsoft | Jun 2025 – Dec 2025 | Built end-to-end supervised, unsupervised, and deep learning systems across CV, NLP, and Azure ML workflows. |
 | **Technical Mentor & Problem Setter** | ICPC Beni Suef Community | Aug 2024 – Present | Trained and mentored **50+ students** for regional contests; authored original practice problems and ran mock competitions. |
